@@ -3,9 +3,9 @@
 cask "helm-terminal" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.30.1"
-  sha256 arm:   "ffcecf0c49c8814b5dbb321144dec6b815b0ff2dd0293dfaec17254781aeca74",
-         intel: "2a39f694608e081f30db28fff2eb63b48e94e66a97cd871c4594b969d8d457b0"
+  version "0.30.2"
+  sha256 arm:   "4dc9b7a498198a6a6ea5a4730d61a27664fe225173fd8ce9293b17b0943db4ae",
+         intel: "f5864661f308f17bc36bd81bfa9e9046a110bcb50c3b41740097d0b6e8ebdf79"
 
   url "https://github.com/YIHSUAN603/Helm/releases/download/v#{version}/Helm_#{version}_#{arch}.dmg"
   name "Helm"
